@@ -10,21 +10,22 @@ as one family. Approved on 2026-11-25.
 | File | Use |
 |---|---|
 | `mark.svg`, `mark.png` | The logo in full colour on transparent: anything from 64 px up |
-| `mark-small.svg`, `favicon-16/32/48.png` | 16 to 48 px: no sparks, no core, heavier lines |
+| `mark-small.svg`, `favicon.svg`, `favicon-16/32/48.png` | 16 to 48 px: no sparks, no core, heavier lines |
 | `mark-black.svg`, `mark-white.svg`, `mark-mono.svg` | One colour: print, stamps, engraving, light or dark single-colour backgrounds |
 | `avatar.svg`, `avatar.png` | Square on the dark background: GitHub, social profiles |
 | `app-icon.svg`, `app-icon-180/192/512.png` | App and PWA icons; the mark sits inside the safe zone for maskable icons |
 | `lockup-horizontal.svg/.png`, `lockup-stacked.svg/.png` | Mark with the name, for headers, covers and signatures |
 
-Everything is drawn by [`scripts/logo.py`](../scripts/logo.py) on a 256 grid; change the
-geometry there, never by hand in an exported file. PNGs come from the SVGs with resvg.
+Everything is drawn by [`scripts/logo.py`](../scripts/logo.py) on a 256 grid, with the
+shared kit of `tenebris-forge/brand-kit` (`brandkit.py`); change the geometry there, never by
+hand in an exported file. PNGs come from the SVGs with the kit's `render.mjs` (resvg).
 
 ## Name
 
 "Tenebris Forge", capital initials, in **Geist ExtraBold (800)**, the typeface of Forja's
 app: "Tenebris" in white (or ink on light backgrounds), "Forge" in the flame's magenta. The
 lockups carry it as outlines, so they look the same everywhere, print included.
-[`scripts/wordmark.py`](../scripts/wordmark.py) makes the outlines from the font in
+The kit's `wordmark.py` makes the outlines (`wordmark.json`) from the font in
 `fonts/` (SIL Open Font Licence, `fonts/LICENSE`); for running text, use Geist itself.
 
 ## Colours
